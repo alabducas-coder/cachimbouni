@@ -1,0 +1,36 @@
+:root {
+  --uni-blue: #003891;
+  --uni-deep: #06122b;
+  --uni-navy: #09226f;
+  --uni-ink: #07090f;
+  --uni-mid: #567cc6;
+  --uni-soft: #86a2da;
+  --uni-pale: #b7c8e8;
+  --uni-gray: #a6a7a9;
+  --paper: #f4f1ea;
+  --paper-2: #e7e1d4;
+  --cream: #fbf7ef;
+  --brass: #c9a227;
+  --brass-soft: #e8c96a;
+  --ember: #d85a1a;
+  --blood: #8b1e2d;
+  --fog: rgba(244, 241, 234, 0.08);
+  --line: rgba(244, 241, 234, 0.14);
+  --line-strong: rgba(244, 241, 234, 0.28);
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0.05, 0.36, 1);
+  --font-display: "Syne", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --nav-h: 84px;
+  --gutter: clamp(20px, 4vw, 64px);
+  --max: 1280px;
+  --max-wide: 1560px;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --nav-h: 72px;
+  }
+}
